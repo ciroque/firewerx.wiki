@@ -9,7 +9,7 @@ My employer, [Avvo](http://www.avvo.com), hosts monthly lightning talks. General
 The rules of lightning talks are:
 
 1. Must be five minutes or less;
-1. Slides should be useful;
+1. Slides should be useful and understandable outside of the talk;
 
 When the call came out for presenters this time I started to consider what I could present. A glance around my desk showed the usual things, computer(s), synthesizers, micro-controller programming boards, and a Raspberry Pi 2.
 
