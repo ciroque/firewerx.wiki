@@ -72,7 +72,15 @@ An endpoint that accepts a matrix to be rendered to the Bicolor LED Matrix.
 
 ### Implementation
 
+As was discussed previously, there are two forms of advanced GPIO use. For this project I2C was used as AdaFruit provides a nice I2C-compatible backpack for the LED Matrix, [you can buy the package from AdaFruit](https://www.adafruit.com/product/902) (minimal soldering is required).
+
 #### The Schematic
+
+The schematic is pretty simple. Need a couple of LED's, a resistor for each LED, and the Bicolor LED Matrix soldered on to the I2C backpack.
+
+The [Eagle CAD]() schematic can be [found in the repo](https://github.com/ciroque/firewerx/blob/master/schematics/primary.sch).
+
+![Schematic](https://github.com/ciroque/firewerx/blob/master/schematics/PrimarySchematic.png)
 
 #### The Code
 
