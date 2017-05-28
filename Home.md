@@ -2,7 +2,7 @@
 
 ## The Impetus
 
-My employer, [Avvo](http://www.avvo.com), hosts lightning talks each months. Generally there are three to five presenters covering a range of topics; most are not work related and about varied topics such as Reading a room, Practical knot tying, and How to dig for the elusive Geoduck. 
+My employer, [Avvo](http://www.avvo.com), hosts monthly lightning talks. Generally there are three to five presenters covering a range of topics; most are not work related and about varied topics such as Reading a room, Practical knot tying, and How to dig for the elusive Geoduck. 
 
 The rules of lightning talks are:
 
@@ -42,5 +42,6 @@ _Full details about these protocols are beyond the scope of this article, but go
 
 Recently I have been learning the [Phoenix Framework](http://www.phoenixframework.org/) using the [Elixir language](https://elixir-lang.org/). Could I get a Phoenix web service running on a Raspberry Pi?
 
-If I could, what could it do that could be interesting enough to demo to a group of 10 - 30 coworkers of various disciplines?
+If I could, what could it do that could be interesting enough to demo to a group of 10 - 30 coworkers of various disciplines in five minutes or less?
+
 
