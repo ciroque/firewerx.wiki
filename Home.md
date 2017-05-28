@@ -15,11 +15,7 @@ Hmmm.
 
 The Raspberry Pi has been sitting there running for a few months with little-to-no use. Could I do something simple and fun that could be presented in five minutes?
 
-## The Idea
-
-Recently I have been learning the [Phoenix Framework](http://www.phoenixframework.org/) using the [Elixir language](https://elixir-lang.org/). Could I get a Phoenix web service running on a Raspberry Pi?
-
-If I could, what could it do that could be interesting enough to demo to a group of 10 - 30 coworkers of various disciplines?
+## Raspberry Pi and General Purpose Input / Output
 
 One thing that makes Raspberry Pi's interesting is the set of 26 General Purpose Input / Output (GPIO) pins. These pins allow contact with physical devices at a very low level. So it's not like attaching a keyboard, mouse, or other USB peripheral; think LEDs or simple switches.
 
@@ -29,4 +25,13 @@ With an LED attached, when the pin is pulled high the LED will turn on; converse
 
 This is the simple case of using a GPIO pin.
 
+## Raspberry Pi Advanced GPIO
+
+That a single LED or other simple on/off can be controlled with a single GPIO pin is nice and all, but what about more advanced devices. What about an array of LED's? Something along the lines of the [Bicolor LED Matrix](https://www.adafruit.com/product/902) from [AdaFruit](https://www.adafruit.com/)?
+
+## The Idea
+
+Recently I have been learning the [Phoenix Framework](http://www.phoenixframework.org/) using the [Elixir language](https://elixir-lang.org/). Could I get a Phoenix web service running on a Raspberry Pi?
+
+If I could, what could it do that could be interesting enough to demo to a group of 10 - 30 coworkers of various disciplines?
 
