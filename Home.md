@@ -65,3 +65,24 @@ Next up is to control a second LED with an endpoint. So a POST method to /led wi
 Now things get interesting, provide the ability to control the aforementioned Bicolor LED Matrix. For this case, several predefined patterns are available that can be chosen via a POST method to the /matrix endpoint with body {pattern: n, brightness: x} will cause a pattern to be displayed at the given brightness. 
 
 If a pattern number outside the available pattern count is given a pattern is chosen at random and displayed. A pattern value of -2 turns the matrix off.
+
+### Step Five
+
+An endpoint that accepts a matrix to be rendered to the Bicolor LED Matrix.
+
+### Implementation
+
+#### The Schematic
+
+#### The Code
+
+The [source code](https://github.com/ciroque/firewerx) is available for perusal, and Pull Requests are welcome. 
+
+The main points of interest are:
+
+1. The use of [Elixir ALE](https://github.com/fhunleth/elixir_ale), to communicate with the GPIO pins; and,
+1. the use of a [periodic actor](https://github.com/ciroque/firewerx/blob/master/web/workers/periodic_blinker.ex) to blink the LED while the service is running.
+
+##### Elixir ALE
+
+Everything in Unix / Linux is a file. So it is possible to simply write values to files located in the `/sys/class/gpio/` directory to control the pins (Hertaville has a [more detailed explanation](http://hertaville.com/introduction-to-accessing-the-raspberry-pis-gpio-in-c.html)).
