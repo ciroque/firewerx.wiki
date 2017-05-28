@@ -100,3 +100,17 @@ The [README](https://github.com/ciroque/firewerx/blob/master/README.md) in the G
 For the Lightning Talk a [demo script](https://github.com/ciroque/firewerx/blob/master/scripts/demo.sh) was written. This was done to exercise the service while the talk was in progress and the [slides](https://github.com/ciroque/firewerx/blob/master/docs/Firewerx.pptx) were presented. This was the easiest way to demo the service as it removed the need to have a network connection on the Raspberry Pi. In order to demo the service from a laptop would have required finding the IP address on the corporate network and introduced risk of demo failure. Creating the script and 'installing' it in `/etc/rc.local` made the Raspberry Pi a self-running, self-contained demo machine.
 
 This also involved creating the [Systemd script](https://github.com/ciroque/firewerx/blob/master/scripts/firewerx.service) to ensure the service started on system boot.
+
+### The Lightning Talk
+
+In general I am not a fan of public speaking. I recognize this as a growth opportunity which is what compelled me to do the lightning talk. Five minutes? Meh, that's easy.
+
+For the most part I think the talk went well, but it all happened so fast I was not convinced that anything coherent came out of my mouth.
+
+It is a pretty rich topic to cover in such a limited time which is why I wrote up this wiki article to add more color and detail to the project.
+
+### Future of the project
+
+Well, I don't really know. It was not intended to be a long-lived project. I have made a couple of tweaks here and there, but nothing major. I have no larger plans either. Though I am definitely open to Pull Requests on the code if you see a better, more Elixiry way of doing things.
+
+
