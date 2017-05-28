@@ -29,6 +29,15 @@ This is the simple case of using a GPIO pin.
 
 That a single LED or other simple on/off can be controlled with a single GPIO pin is nice and all, but what about more advanced devices. What about an array of LED's? Something along the lines of the [Bicolor LED Matrix](https://www.adafruit.com/product/902) from [AdaFruit](https://www.adafruit.com/)?
 
+With 64 different LED's the Bicolor LED Matrix would consume more pins than are available on the Raspberry Pi!
+
+Fortunately there are ways to handle this situation. At least two other protocols can be used:
+
+1. SPI: Serial Peripheral Interface
+1. I2C: Inter-Integrated Circuit
+
+_Full details about these protocols are beyond the scope of this article, but good starting points are [SPI](https://en.wikipedia.org/wiki/Serial_Peripheral_Interface_Bus) and [I2C](https://en.wikipedia.org/wiki/I²C)._
+
 ## The Idea
 
 Recently I have been learning the [Phoenix Framework](http://www.phoenixframework.org/) using the [Elixir language](https://elixir-lang.org/). Could I get a Phoenix web service running on a Raspberry Pi?
