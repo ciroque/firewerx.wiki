@@ -86,3 +86,17 @@ The main points of interest are:
 ##### Elixir ALE
 
 Everything in Unix / Linux is a file. So it is possible to simply write values to files located in the `/sys/class/gpio/` directory to control the pins (Hertaville has a [more detailed explanation](http://hertaville.com/introduction-to-accessing-the-raspberry-pis-gpio-in-c.html)).
+
+A better way, however, is to use system drivers to interface with the GPIO pins. To this end, [fhunleth](https://github.com/fhunleth) has created a port of the [Erlang/ALE](https://github.com/esl/erlang-ale) library for use with Elixir. This makes it possible to write idiomatic Elixir when working with the GPIO pins.
+
+##### Periodic Actor
+
+This is a staple of many Actor-based systems. The ability for an actor to send a message to itself. Introducing a time-based dimension allows a solution to be self-contained and obviates the need to use external processes such as cron.
+
+### The Repo
+
+The [README](https://github.com/ciroque/firewerx/blob/master/README.md) in the GitHub repo has detailed steps to set up the Raspberry Pi to run the code. 
+
+For the Lightning Talk a [demo script](https://github.com/ciroque/firewerx/blob/master/scripts/demo.sh) was written. This was done to exercise the service while the talk was in progress and the [slides](https://github.com/ciroque/firewerx/blob/master/docs/Firewerx.pptx) were presented. This was the easiest way to demo the service as it removed the need to have a network connection on the Raspberry Pi. In order to demo the service from a laptop would have required finding the IP address on the corporate network and introduced risk of demo failure. Creating the script and 'installing' it in `/etc/rc.local` made the Raspberry Pi a self-running, self-contained demo machine.
+
+This also involved creating the [Systemd script](https://github.com/ciroque/firewerx/blob/master/scripts/firewerx.service) to ensure the service started on system boot.
