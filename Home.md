@@ -1,5 +1,7 @@
 # Firewerx
 
+An excursion in Elixir / Phoenix / Raspberry Pi
+
 ## The Impetus
 
 My employer, [Avvo](http://www.avvo.com), hosts monthly lightning talks. Generally there are three to five presenters covering a range of topics; most are not work related and about varied topics such as Reading a room, Practical knot tying, and How to dig for the elusive Geoduck. 
