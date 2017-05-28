@@ -44,4 +44,22 @@ Recently I have been learning the [Phoenix Framework](http://www.phoenixframewor
 
 If I could, what could it do that could be interesting enough to demo to a group of 10 - 30 coworkers of various disciplines in five minutes or less?
 
+Given all this I came up with the following plan.
 
+### Step One
+
+First, get a simple web service based on the Phoenix Framework that will respond to a /ping endpoint. This would be merely to prove that Phoenix, Elixir, and Erlang can run on the Raspberry Pi (with Raspbian as the OS).
+
+### Step Two
+
+Next, have the service blink an LED while it is running. This proves that it is possible to access the GPIO pins from Elixir. Additionally, it uses a Periodic Actor by way of Erlang's and Elixir's lightweight Process implementation.
+
+### Step Three
+
+Next up is to control a second LED with an endpoint. So a POST method to /led with body {value: 0} turns the LED off, and {value: 1} turns the LED on.
+
+### Step Four
+
+Now things get interesting, provide the ability to control the aforementioned Bicolor LED Matrix. For this case, several predefined patterns are defined that can be chosen via a POST method to the /matrix endpoint with body {pattern: n, brightness: x} will cause a pattern to be displayed at the given brightness. 
+
+If a pattern number outside the available pattern count is given a pattern is chosen at random and displayed. A pattern value of -2 turns the matrix off.
