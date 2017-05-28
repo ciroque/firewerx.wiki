@@ -111,6 +111,8 @@ It is a pretty rich topic to cover in such a limited time which is why I wrote u
 
 ### Future of the project
 
-Well, I don't really know. It was not intended to be a long-lived project. I have made a couple of tweaks here and there, but nothing major. I have no larger plans either. Though I am definitely open to Pull Requests on the code if you see a better, more Elixiry way of doing things.
+Well, I don't really know. It was not intended to be a long-lived project. I have made a couple of tweaks here and there, but nothing major. I have no larger plans either. I am definitely open to Pull Requests on the code if you see a better, more Elixiry way of doing things.
+
+I did not use TDD for this either. That is a huge departure for me. Setting up mocks for the GPIO header was not something for which I had the time, nor the inclination to pursue.
 
 
