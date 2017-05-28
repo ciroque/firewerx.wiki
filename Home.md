@@ -19,7 +19,7 @@ The Raspberry Pi has been sitting there running for a few months with little-to-
 
 ## Raspberry Pi and General Purpose Input / Output
 
-One thing that makes Raspberry Pi's interesting is the set of 26 General Purpose Input / Output (GPIO) pins. These pins allow contact with physical devices at a very low level. So it's not like attaching a keyboard, mouse, or other USB peripheral; think LEDs or simple switches.
+One thing that makes Raspberry Pi's interesting is the set of 26 General Purpose Input / Output (GPIO) pins. These pins allow connection with physical devices at a very low level. So it's not like attaching a keyboard, mouse, or other USB peripheral; think LEDs or simple switches.
 
 Fundamentally a GPIO pin is either on or off. When the pin is 'pulled high' there is a voltage present. The voltage is usually 3.3V or 5V DC. When the pin is 'pulled low' there is no voltage present. 
 
